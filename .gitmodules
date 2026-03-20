@@ -1,0 +1,3 @@
+[submodule "modal-examples"]
+	path = modal-examples
+	url = https://github.com/modal-labs/modal-examples

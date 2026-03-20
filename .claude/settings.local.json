@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "mcp__memory-ref__create_entities",
+      "mcp__memory-ref__read_graph",
+      "WebFetch(domain:huggingface.co)"
+    ]
+  },
+  "enableAllProjectMcpServers": false
+}
